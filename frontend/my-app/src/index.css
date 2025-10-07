@@ -1,0 +1,274 @@
+/* ===== Global Styles ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* ===== Container ===== */
+.p-8 {
+  padding: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ===== Heading ===== */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Add Button ===== */
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.bg-blue-500 {
+  background-color: #007bff;
+}
+
+.bg-blue-500:hover {
+  background-color: #0069d9;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.rounded-lg {
+  border-radius: 8px;
+}
+
+.transition-colors {
+  transition: all 0.2s ease-in-out;
+}
+
+.flex.items-center svg {
+  vertical-align: middle;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  margin-top: 1rem;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+th {
+  background-color: #f1f1f1;
+  font-weight: 600;
+  color: #444;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.9rem;
+}
+
+tbody tr:hover {
+  background-color: #f9fafc;
+  transition: background-color 0.3s ease;
+}
+
+/* ===== Empty / Loading State ===== */
+.text-center {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 1.1rem;
+  color: #777;
+}
+
+/* ===== Action Buttons ===== */
+.text-blue-500 {
+  color: #007bff;
+}
+
+.text-blue-500:hover {
+  color: #0056b3;
+}
+
+.text-green-500 {
+  color: #28a745;
+}
+
+.text-green-500:hover {
+  color: #1e7e34;
+}
+
+.text-red-500 {
+  color: #dc3545;
+}
+
+.text-red-500:hover {
+  color: #b02a37;
+}
+
+/* ===== Icons Layout ===== */
+.flex.justify-center {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .p-8 {
+    padding: 1rem;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  th,
+  td {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 500px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .bg-blue-500 {
+    padding: 0.5rem 0.8rem;
+  }
+}
+/* ===== Global Styles ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* ===== Container ===== */
+.p-4 {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ===== Back Button ===== */
+button, .back-button {
+  background-color: #007bff;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+button:hover, .back-button:hover {
+  background-color: #0056b3;
+}
+
+/* ===== Card ===== */
+.bg-white {
+  background-color: #fff;
+}
+
+.p-6 {
+  padding: 1.5rem;
+}
+
+.rounded-lg {
+  border-radius: 12px;
+}
+
+.shadow-md {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ===== Book Detail Rows ===== */
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.text-xl {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.text-gray-500 {
+  color: #6b7280;
+}
+
+span {
+  display: inline-block;
+}
+
+span + span {
+  font-weight: 500;
+  color: #111;
+}
+
+/* ===== Spinner ===== */
+.spinner {
+  display: block;
+  margin: 50px auto;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #007bff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .p-4 {
+    padding: 1rem;
+  }
+
+  .text-xl {
+    font-size: 1rem;
+  }
+
+  .p-6 {
+    padding: 1rem;
+  }
+}

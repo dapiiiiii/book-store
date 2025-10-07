@@ -1,0 +1,10 @@
+import React from "react";
+
+const Spinner = () => {
+  return (
+    <div className='animate-pin w-16 h-16 border-4 border-blue-500 border-dotted rounded-full bg-sky-600'>
+
+    </div>
+    )
+}
+export default Spinner;
